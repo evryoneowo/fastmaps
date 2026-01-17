@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastmaps"
+version = "1.0.0"
+description = "Map manager for DDNet"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "evryoneowo", email = "evryhvhtt@gmail.com"}
+]
+dependencies = [
+    "beautifulsoup4",
+    "rapidfuzz"
+]
+
+[project.scripts]
+fastmaps = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
